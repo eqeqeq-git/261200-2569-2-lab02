@@ -17,6 +17,6 @@ Class methods: getTotalCount()
 - setFanSpeed(int speed): รับความแรงลมเป็น input ไม่ return ถ้าเครื่องปิดอยู่หรือค่าไม่อยู่ในช่วง 0-3 จะไม่เปลี่ยนค่า นอกนั้นตั้งค่า fanSpeed
 - setMode(Mode mode): รับโหมดเป็น input ไม่ return เก็บค่าลงใน mode
 - setPm25Density(int value): รับค่าฝุ่น PM2.5 เป็น input ไม่ return เก็บค่าลง pm25Density และถ้าเครื่องเปิดอยู่ในโหมด AUTO จะปรับความแรงลมเป็น 3 เมื่อ value > 100, เป็น 2 เมื่อ value > 35, นอกนั้นเป็น 1
-- status(): ไม่รับ input return String สรุป model, serialNo, สถานะเปิด/ปิด, ความแรงลม, โหมด return ค่า PM2.5
+- status(): ไม่รับ input return String สรุป model, serialNo, สถานะเปิด/ปิด, ความแรงลม, ค่า PM2.5
 - getTotalCount(): ไม่รับ input return ค่า totalCount (int)
 - Constructor: รับ model และ serialNo เป็น input (และอาจรับ make, price, color, dimension เพิ่มได้) ตั้งค่า field เริ่มต้นให้เครื่องปิด ความแรงลมเป็น 0 โหมด AUTO และบวก totalCount เพิ่ม 1
